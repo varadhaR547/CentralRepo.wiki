@@ -7,6 +7,7 @@ For certain controlled environments (such as test servers, automation setups, or
 _⚠️ _**Important**_: Disabling UAC reduces system security. This should only be done in secure, non-production, or controlled environments._
 
 **PowerShell Commands**
+
 Run the following commands in an elevated PowerShell session (Run as Administrator):
 
    _Set-ItemProperty -Path "HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System" -Name "EnableLUA" -Value 0_
