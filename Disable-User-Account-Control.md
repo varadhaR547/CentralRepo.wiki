@@ -1,5 +1,4 @@
-# Server Settings
-## 1. Disable User Account Control (UAC)
+# Disable User Account Control (UAC)
 User Account Control (UAC) is a Windows security feature that helps prevent unauthorized changes to the operating system.
 For certain controlled environments (such as test servers, automation setups, or lab environments), UAC may be disabled to:
    * Avoid permission prompts during automation
