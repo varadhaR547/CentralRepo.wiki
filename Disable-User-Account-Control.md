@@ -4,8 +4,8 @@ For certain controlled environments (such as test servers, automation setups, or
    * Avoid permission prompts during automation
    * Simplify administrative scripting
    * Enable uninterrupted execution of background processes
-_⚠️ _**Important**_: Disabling UAC reduces system security. This should only be done in secure, non-production, or controlled environments._
 
+_⚠️ _**Important**_: Disabling UAC reduces system security. This should only be done in secure, non-production, or controlled environments._
 
 **PowerShell Commands**
 Run the following commands in an elevated PowerShell session (Run as Administrator):
