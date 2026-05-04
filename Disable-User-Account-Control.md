@@ -6,17 +6,17 @@ For certain controlled environments (such as test servers, automation setups, or
    * Enable uninterrupted execution of background processes
 _⚠️ _**Important**_: Disabling UAC reduces system security. This should only be done in secure, non-production, or controlled environments._
 
-**PowerShell Commands**
 
+**PowerShell Commands**
 Run the following commands in an elevated PowerShell session (Run as Administrator):
 
-   _Set-ItemProperty -Path "HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System" -Name "EnableLUA" -Value 0_
+  ` _Set-ItemProperty -Path "HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System" -Name "EnableLUA" -Value 0_`
 
-   _Set-ItemProperty -Path "HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System" -Name "ConsentPromptBehaviorAdmin" -Value 0_
+   `_Set-ItemProperty -Path "HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System" -Name "ConsentPromptBehaviorAdmin" -Value 0_`
 
-   _Set-ItemProperty -Path "HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System" -Name "PromptOnSecureDesktop" -Value 0_
+   `_Set-ItemProperty -Path "HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System" -Name "PromptOnSecureDesktop" -Value 0_`
 
-   _Restart-Computer_
+   `_Restart-Computer_`
 
    <img width="1004" height="272" alt="image" src="https://github.com/user-attachments/assets/0b3fd5ca-2d6c-4470-8100-d46a5efd24b6" />
 
